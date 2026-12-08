@@ -1,0 +1,45 @@
+{
+  "id": "/",
+  "name": "Klinik Aisiyah Moyudan",
+  "short_name": "Klinik AM",
+  "description": "Sistem Informasi Manajemen Klinik Pratama Aisiyah Moyudan dengan EMR, Triage, Farmasi, Kasir, dan Bridging BPJS.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#059669",
+  "categories": [
+    "medical",
+    "productivity",
+    "business"
+  ],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "com.klinikaisiyah.moyudan.twa",
+      "url": "https://play.google.com/store/apps/details?id=com.klinikaisiyah.moyudan.twa"
+    }
+  ],
+  "prefer_related_applications": false
+}

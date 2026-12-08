@@ -1,0 +1,6 @@
+{
+  "name": "Klinik Aisiyah Moyudan",
+  "description": "Sistem Informasi Manajemen Klinik Pratama Aisiyah Moyudan dengan Rekam Medis Elektronik, Triage, Farmasi, Kasir, dan Bridging BPJS.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
